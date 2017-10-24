@@ -6,7 +6,7 @@ For the XSLT activities, we’ll be using oXygen XML Editor, which you can insta
 3.	Click “Get Trial License” then follow instructions on downloading and installing the software.
 
 # Permanent License
-1.	On the oXygen website, go to the [But Oxygen XML Editor](https://www.oxygenxml.com/xml_editor/buy_oxygen_xml_editor.html#_new_oxy) page.
+1.	On the oXygen website, go to the [Buy Oxygen XML Editor](https://www.oxygenxml.com/xml_editor/buy_oxygen_xml_editor.html#_new_oxy) page.
 2.	Choose the license type and Add to Cart.
 3.	Purchase the license then follow instructions on downloading and installing the software.
 
