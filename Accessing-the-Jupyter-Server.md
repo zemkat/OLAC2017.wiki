@@ -9,7 +9,6 @@ To login:
 2. Click the orange button, and login with your Google account.
 3. Start your server with the green button.
 4. You will see some files you can browse, but we’ll mainly be using the Terminal. To
-access this, use the “New” menu on the far right, and select Terminal from the
-options.
+access this, click the "Open Terminal" button on the right.
 
 You should now be logged in to a Terminal, and ready for the activities!
