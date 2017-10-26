@@ -1,4 +1,4 @@
-# XSLT in oXygen Tutorial
+# XSLT in oXygen
 
 ## Downloading sample files
 
