@@ -4,12 +4,13 @@
 
 _To download all of the examples:_
 
-1. Go to https://minhaskamal.github.io/DownGit/#/home?url=https://github.com/zemkat/OLAC2017/tree/master/XSLT/Sample_files
+1. Go to https://minhaskamal.github.io/DownGit/#/home?url=https://github.com/zemkat/OLAC2017/tree/master/XSLT/Sample_filesv
+1. Go to https://minhaskamal.github.io/DownGit/#/home?url=https://github.com/zemkat/OLAC2017/tree/master/OpenRefine/Sample_files
 
 _To download individual files:_
 
 1. Go to https://github.com/zemkat/OLAC2017
-1. Open the XSLT/Sample_files folder
+1. Open the XSLT/Sample_files or OpenRefine/Sample_files folder
 1. Open the folder of the files you wish to download
 1. Open the file then click the Download button
 
